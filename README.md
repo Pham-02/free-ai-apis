@@ -77,6 +77,7 @@ No credit card required. Build AI apps for $0.
 | [NVIDIA NIM](https://build.nvidia.com) | Hosted Llama, DeepSeek, Qwen, Nemotron and more, OpenAI-compatible | Free prototyping access via NVIDIA Developer Program, rate limited | `apiKey` | [Docs](https://docs.api.nvidia.com) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Serverless open-source LLMs, image and speech models | 10,000 Neurons/day free | `apiKey` | [Docs](https://developers.cloudflare.com/workers-ai/) |
 | [Z.ai (Zhipu)](https://z.ai) | GLM models via API | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are free | `apiKey` | [Docs](https://docs.z.ai) |
+| [OpenCSG](https://opencsg.com) | Open-source LLM community and API platform | CNY 30 credits + 1-month CSGLite on signup and verification; no card required | `apiKey` | [Docs](https://opencsg.com/aigateway/v1) |
 
 <div align="right"><a href="#contents">Back to top</a></div>
 
